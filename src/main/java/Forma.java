@@ -1,3 +1,5 @@
+import com.formdev.flatlaf.FlatDarculaLaf;
+
 import javax.swing.*;
 
 public class Forma extends JFrame {
@@ -15,6 +17,7 @@ public class Forma extends JFrame {
     }
 
     public static void main(String[] args) {
+        FlatDarculaLaf.setup(); //Cambiar look and field a modo oscuro
         Forma forma = new Forma();
         forma.setVisible(true);
     }
